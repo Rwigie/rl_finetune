@@ -1,0 +1,30 @@
+# Training config (split from rl/config.yaml)
+training:
+  num_iterations: 200
+  algorithm: ppo
+  scene_refresh_interval: 1
+  log_interval: 5
+  eval_interval: 5
+  save_interval: 5
+  output_dir: 'runs'
+  run_name: null
+  best_metric: 'eval/success_rate'
+  device: 'cuda'
+  logging:
+    enabled: True
+    tensorboard: True
+    json_filename: 'metrics.jsonl'
+
+evaluation:
+  num_eval_episodes: 1024
+
+ppo:
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_eps: 0.2
+  entropy_coef: 0.01
+  value_coef: 0.5
+  max_grad_norm: 0.5
+  num_epochs: 5
+  minibatch_size: 512
+  rollout_len: 128

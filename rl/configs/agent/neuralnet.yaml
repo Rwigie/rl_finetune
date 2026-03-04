@@ -1,0 +1,25 @@
+# Policy/agent config (split from rl/config.yaml)
+pi_sim_agent:
+  trainable: True
+  num_controlled_agents: 1
+  type: policy
+  mode: pretrained
+  library: NeuralNet
+  pretrained_path: 'daphne-cornelisse/policy_S10_000_02_27'
+  learning_rate: 1e-5
+pi_sim_agent_2:
+  trainable: False
+  num_controlled_agents: 0
+  type: policy
+  mode: pretrained
+  library: NeuralNet
+  pretrained_path: 'daphne-cornelisse/policy_S10_000_02_27'
+  learning_rate: 1e-4
+mlp:
+  trainable: False
+  num_controlled_agents: 0
+  type: backbone
+  mode: from_scratch
+  library: local
+  pretrained_path: null
+  learning_rate: 1e-5

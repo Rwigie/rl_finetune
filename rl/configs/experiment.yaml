@@ -1,0 +1,6 @@
+# Experiment composition file (no code changes required)
+# Use these paths in your launcher or loader as needed.
+
+env: configs/env/gpudrive.yaml
+agent: configs/agent/neuralnet.yaml
+train: configs/train/ppo_default.yaml

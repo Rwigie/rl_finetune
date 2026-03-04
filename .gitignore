@@ -1,0 +1,47 @@
+rl/data/testing
+rl/data/validation
+rl/data/training
+
+# Exclude full gpudrive subtree for this repo
+gpudrive/
+CausalMTR-BC/
+
+# Exclude large artifacts under CMTR
+CausalMTR-BC/CMTR/**/checkpoints/
+CausalMTR-BC/CMTR/**/runs/
+CausalMTR-BC/CMTR/**/logs/
+CausalMTR-BC/CMTR/**/output/
+CausalMTR-BC/CMTR/**/outputs/
+CausalMTR-BC/CMTR/**/data/
+CausalMTR-BC/CMTR/**/*.pt
+CausalMTR-BC/CMTR/**/*.pth
+CausalMTR-BC/CMTR/**/*.ckpt
+CausalMTR-BC/CMTR/**/*.pt.tar
+CausalMTR-BC/CMTR/**/*.bin
+CausalMTR-BC/CMTR/**/*.onnx
+CausalMTR-BC/CMTR/**/*.npy
+CausalMTR-BC/CMTR/**/*.npz
+CausalMTR-BC/CMTR/**/*.pkl
+CausalMTR-BC/CMTR/**/*.pickle
+CausalMTR-BC/CMTR/**/*.h5
+CausalMTR-BC/CMTR/**/*.hdf5
+CausalMTR-BC/CMTR/**/*.parquet
+CausalMTR-BC/CMTR/**/*.tfrecord
+CausalMTR-BC/CMTR/**/*.tar
+CausalMTR-BC/CMTR/**/*.tar.gz
+CausalMTR-BC/CMTR/**/*.zip
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyTorch / DL checkpoints
+*.pt
+*.pth
+*.ckpt
+*.pt.tar
+
+checkpoints/
+runs/
+logs/

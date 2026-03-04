@@ -1,0 +1,12 @@
+# Environment config (split from rl/config.yaml)
+train_root: 'data/processed/training'
+eval_root: 'data/processed/validation'
+num_envs: 256
+eval_num_envs: 256
+dataset_size: 10000
+sample_with_replacement: True
+max_controlled_agents: 5
+dynamics_model: 'classic'
+action_space_steer_disc: 13
+action_space_accel_disc: 7
+device: 'cuda'

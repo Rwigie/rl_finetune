@@ -1,0 +1,13 @@
+cmtr_model:
+  trainable: False
+  num_controlled_agents: 0
+  type: predictor
+  mode: pretrained
+  library: CMTR
+  cfg_file: '/home/rui/project/rl_finetune/CausalMTR-BC/CMTR/tools/cfgs/waymo/mtr+20_percent_data.yaml'
+  ckpt_path: '/home/rui/project/rl_finetune/CausalMTR-BC/models/cmtr-bc-training-2025-06-02-N1XSf.pth'
+  overrides:
+    D_MODEL: 256
+    NUM_DECODER_LAYERS: 5
+    NUM_FUTURE_FRAMES: 10
+    NUM_INPUT_ATTR_MAP: 13

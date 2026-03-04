@@ -1,0 +1,20 @@
+data/data/processed/
+data/data/processed/.cache/
+data/raw/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyTorch / DL checkpoints
+*.pt
+*.pth
+*.ckpt
+*.pt.tar
+
+checkpoints/
+runs/
+logs/
+
+CausalMTR-BC-main/

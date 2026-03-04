@@ -1,0 +1,21 @@
+ego_state: true
+road_map_obs: true
+partner_obs: true
+norm_obs: true
+remove_non_vehicles: true
+lidar_obs: false
+reward_type: "weighted_combination"
+collision_weight: -0.75
+off_road_weight: -0.75
+dynamics_model: "classic"
+collision_behavior: "ignore"
+dist_to_goal_threshold: 2.0
+polyline_reduction_threshold: 0.1
+sampling_seed: null  
+obs_radius: 50.0
+init_roadgraph: False
+render_3d: True
+action_space_steer_disc: 13
+action_space_accel_disc: 7
+device: "cpu"
+
